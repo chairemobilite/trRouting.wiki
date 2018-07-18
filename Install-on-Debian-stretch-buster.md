@@ -1,9 +1,9 @@
 # Upgrade stretch to buster
 
-`sudo apt-get update`
-`sudo apt-get upgrade`
-`sudo apt-get dist-upgrade`
-`sudo sed -i 's/stretch/buster/g' /etc/apt/sources.list`
+`sudo apt-get update`  
+`sudo apt-get upgrade`  
+`sudo apt-get dist-upgrade`  
+`sudo sed -i 's/stretch/buster/g' /etc/apt/sources.list`  
 `sudo apt-get update`
 `sudo apt-get upgrade`
 `sudo apt-get dist-upgrade`
