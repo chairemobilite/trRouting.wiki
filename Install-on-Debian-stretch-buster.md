@@ -6,8 +6,8 @@ sudo apt-get dist-upgrade
 sudo sed -i 's/stretch/buster/g' /etc/apt/sources.list
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get dist-upgrade```
-```sudo apt-get install libcurl4 gcc g++ cmake  libstxxl-dev libxml2-dev libsparsehash-dev libbz2-dev zlib1g-dev libzip-dev libgomp1 liblua5.2-dev pkg-config libgdal-dev libtbb-dev libexpat1-dev libicu-dev autotools-dev python-dev build-essential cmake git postgis libpq-dev postgresql-contrib postgresql-server-dev-10 curl```
+sudo apt-get dist-upgrade
+sudo apt-get install libcurl4 gcc g++ cmake  libstxxl-dev libxml2-dev libsparsehash-dev libbz2-dev zlib1g-dev libzip-dev libgomp1 liblua5.2-dev pkg-config libgdal-dev libtbb-dev libexpat1-dev libicu-dev autotools-dev python-dev build-essential cmake git postgis libpq-dev postgresql-contrib postgresql-server-dev-10 curl```
 
 # Install RVM before getting ruby
 
