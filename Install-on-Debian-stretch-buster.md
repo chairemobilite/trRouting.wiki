@@ -11,13 +11,13 @@
 
 # Install RVM before getting ruby
 
-GPG often returns an error on debian. If that is the case, it is a DNS error most likely and can be fixed by pinging keys.gnupg.net and using the IP adress instead of the full url:
+GPG often returns an error on debian. If that is the case, it is a DNS error most likely and can be fixed by pinging keys.gnupg.net and using the IP adress instead of the full url:  
 `gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3`  
 `\curl -sSL https://get.rvm.io | bash -s stable`
 
 # Install boost
 
-At the time of writing, 1.62 is the version available and is also the minimum version needed for TrRouting:
+At the time of writing, 1.62 is the version available and is also the minimum version needed for TrRouting:  
 `sudo apt-get install libboost-dev libboost-filesystem-dev libboost-thread-dev libboost-system-dev libboost-regex-dev libboost-program-options-dev libboost-iostreams-dev libboost-test-dev libboost-all-dev libjsoncpp-dev libmsgpack-dev libyaml-cpp-dev libncurses5-dev`
 
 # Install osrm-backend
