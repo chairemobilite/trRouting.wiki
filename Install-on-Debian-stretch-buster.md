@@ -28,7 +28,9 @@ At the time of writing, 1.62 is the version available and is also the minimum ve
 `cd build`  
 `cmake .. -DCMAKE_BUILD_TYPE=Release`  
 `cmake --build .`  
-`sudo cmake --build . --target install`
+`sudo cmake --build . --target install`  
+`cd ..`  
+`cd ..`
 
 # Install trRouting:
 
