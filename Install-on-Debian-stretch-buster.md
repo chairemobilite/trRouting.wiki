@@ -13,7 +13,8 @@
 
 GPG often returns an error on debian. If that is the case, it is a DNS error most likely and can be fixed by pinging keys.gnupg.net and using the IP adress instead of the full url:  
 `gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3`  
-`\curl -sSL https://get.rvm.io | bash -s stable`
+`\curl -sSL https://get.rvm.io | bash -s stable`  
+`source ~/.rvm/scripts/rvm`
 
 # Install boost
 
